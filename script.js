@@ -194,6 +194,9 @@ svg.addEventListener("pointermove", (e) => {
 });
 ["pointerup", "pointercancel"].forEach((type) => window.addEventListener(type, () => { last = null; }));
 
+// El micrófono lleva a Shows sin hacer sonar las cuerdas
+document.getElementById("mic").addEventListener("pointerdown", (e) => e.stopPropagation());
+
 document.getElementById("strum").addEventListener("click", () => {
   strings.forEach((s, i) => pluck(s, 850, i * 0.05));
-})
+});
