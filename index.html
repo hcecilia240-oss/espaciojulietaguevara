@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Espacio Julieta Guevara | Escuela de música y shows en vivo</title>
+  <meta name="description" content="Escuela de música en Tristán Suárez. Clases individuales de canto, piano, guitarra, bajo, ukelele, violín, flauta y percusión para todas las edades. Shows en vivo y karaoke.">
+  <link rel="icon" href="img/logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700&family=Instrument+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="header">
+    <div class="wrap header-in">
+      <a class="logo" href="#inicio">
+        <span class="logo-img"><img src="img/logo.jpeg" alt=""></span>
+        Espacio Julieta Guevara
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#clases">Clases</a>
+        <a href="#inscripcion">Inscripción</a>
+        <a href="#espacio">Espacio</a>
+        <a href="#shows">Shows</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section class="hero" id="inicio">
+      <div class="wrap hero-in">
+        <div>
+          <h1>Encontrá tu propio camino en la música</h1>
+          <p>Clases individuales de instrumento y canto, para todas las edades y niveles. Y shows en vivo para tus eventos.</p>
+          <div class="btns">
+            <a class="btn" data-wa="¡Hola! Quiero consultar por las clases." href="https://wa.me/5491127972045">Consultar por clases</a>
+            <a class="btn btn-line" href="#shows">Contratar un show</a>
+          </div>
+        </div>
+        <img src="img/4ab5be36-bdcc-4628-9c7d-188c7526a54a.jpg" alt="Cartel iluminado de Espacio Julieta Guevara al atardecer">
+      </div>
+
+      <div class="guitar">
+        <svg id="guitar" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Guitarra con seis cuerdas que suenan al tocarlas">
+          <path fill="#c69c6b" d="M1440-40V460H1010C900 460 870 425 780 425S590 470 520 400C470 350 480 290 480 210S470 70 520 20C590-50 690-5 780-5S900-40 1010-40Z"/>
+          <circle cx="850" cy="210" r="158" fill="none" stroke="#8a6038" stroke-width="5"/>
+          <circle cx="850" cy="210" r="143" fill="none" stroke="#f3e8d5" stroke-width="12" stroke-dasharray="9 7"/>
+          <circle cx="850" cy="210" r="126" fill="#2e2018"/>
+          <path fill="#4a3324" d="M0 112H730V308H0Z"/>
+          <path stroke="#d9c39f" stroke-width="4" d="M70 112V308M190 112V308M304 112V308M411 112V308M512 112V308M608 112V308M698 112V308"/>
+          <g fill="#f3e8d5"><circle cx="247" cy="210" r="9"/><circle cx="462" cy="210" r="9"/><circle cx="653" cy="210" r="9"/></g>
+          <rect x="1220" y="80" width="62" height="260" rx="10" fill="#4a3324"/>
+          <rect x="1230" y="112" width="9" height="196" fill="#f3e8d5"/>
+          <g id="strings" fill="none" stroke="#fffaf0"></g>
+        </svg>
+        <button class="btn strum" id="strum" type="button">Rasguear la guitarra</button>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="about" id="nosotros">
+      <div class="wrap about-in">
+        <img src="img/015c68c7-ac01-4df2-84e8-2e10137d9ced.jpg" alt="Una persona sonríe con su instrumento al hombro frente al logo del espacio" loading="lazy">
+        <div>
+          <h2>Un espacio para crear y recrear la música</h2>
+          <div class="text">
+            <p>Somos una escuela donde la pasión por la música, la enseñanza y la creatividad se unen para acompañar a cada alumno en su aprendizaje.</p>
+            <p>El proyecto nace de la trayectoria de Julieta Guevara, con 10 años de recorrido en la enseñanza musical. Lo que empezó como un acompañamiento individual fue creciendo y, en marzo de 2025, abrió su propio espacio con nuevos profesores y más propuestas.</p>
+            <p>El equipo docente está integrado por profesionales recibidos de conservatorios y de la Universidad Nacional de las Artes.</p>
+          </div>
+          <div class="facts">
+            <p><strong>10 años</strong> de enseñanza musical</p>
+            <p><strong>Uno a uno</strong> clases adaptadas a tus tiempos y objetivos</p>
+            <p><strong>Tu estilo</strong> elegís la música que querés tocar</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLASES: cada <details> es una clase -->
+    <section class="classes" id="clases">
+      <div class="wrap">
+        <h2>Elegí qué querés estudiar</h2>
+
+        <details name="clase" open>
+          <summary>Canto <span>Técnica vocal desde cero o para avanzar</span></summary>
+          <div class="class-body">
+            <div>
+              <p>Respiración, vocalización con piano y ejercicios para que te animes a cantar y encuentres tu propio estilo. Cantar es una habilidad: se aprende con técnica, práctica y ejecución.</p>
+              <p>Empezamos por entender cómo funciona la voz y trabajamos sus dos pilares: la columna de aire, que sostiene la afinación, y la colocación, que le da cuerpo y calidad al sonido. También las voces de pecho, cabeza y falsete, y el pasaje entre ellas.</p>
+              <a class="btn" data-wa="¡Hola! Quiero consultar por las clases de canto." href="https://wa.me/5491127972045">Consultar por canto</a>
+            </div>
+            <ul>
+              <li>Cantar sin esfuerzo y sin forzar la voz</li>
+              <li>Ampliar el registro y ganar potencia</li>
+              <li>Mejorar la afinación en todo el registro</li>
+              <li>Dominar distintos recursos vocales</li>
+            </ul>
+          </div>
+        </details>
+
+        <details name="clase">
+          <summary>Piano y teclado <span>Paso a paso, para principiantes y avanzados</span></summary>
+          <div class="class-body">
+            <div>
+              <p>Clases interactivas en las que elegís el estilo que te gusta y el profesor va dosificando la dificultad. El dominio del instrumento llega con práctica y constancia: un rato todos los días alcanza para ir avanzando.</p>
+              <a class="btn" data-wa="¡Hola! Quiero consultar por las clases de piano." href="https://wa.me/5491127972045">Consultar por piano</a>
+            </div>
+            <ul>
+              <li>Podés empezar desde cero</li>
+              <li>Repertorio a tu gusto</li>
+              <li>Dificultad gradual</li>
+            </ul>
+          </div>
+        </details>
+
+        <details name="clase">
+          <summary>Guitarra <span>Clásica, acústica y eléctrica</span></summary>
+          <div class="class-body">
+            <div>
+              <p>Jazz, rock, música popular argentina y el estilo que quieras. En cada clase, de una hora, te llevás material para tocar en la semana: canciones, escalas y ejercicios.</p>
+              <a class="btn" data-wa="¡Hola! Quiero consultar por las clases de guitarra." href="https://wa.me/5491127972045">Consultar por guitarra</a>
+            </div>
+            <ul>
+              <li>Técnica con púa y con dedos</li>
+              <li>Escalas, acordes y armonía</li>
+              <li>Improvisación y solos</li>
+              <li>Entrenamiento rítmico</li>
+            </ul>
+          </div>
+        </details>
+
+        <details name="clase">
+          <summary>Bajo <span>Más gimnasia que talento</span></summary>
+          <div class="class-body">
+            <div>
+              <p>Cuanto más tocás, más cómodos se mueven los dedos sobre el instrumento. Las clases son de una hora y te llevás material para practicar en la semana, orientado a la música que elijas.</p>
+              <a class="btn" data-wa="¡Hola! Quiero consultar por las clases de bajo." href="https://wa.me/5491127972045">Consultar por bajo</a>
+            </div>
+            <ul>
+              <li>Canciones</li>
+              <li>Escalas</li>
+              <li>Ejercicios</li>
+            </ul>
+          </div>
+        </details>
+
+        <details name="clase">
+          <summary>Ukelele <span>Un disfrute, no un compromiso</span></summary>
+          <div class="class-body">
+            <div>
+              <p>Trabajamos la técnica y la expresión para que tocar sea un disfrute, y encuentres en tu día a día un momento para expresarte a través de la música.</p>
+              <a class="btn" data-wa="¡Hola! Quiero consultar por las clases de ukelele." href="https://wa.me/5491127972045">Consultar por ukelele</a>
+            </div>
+            <ul>
+              <li>Elementos técnicos</li>
+              <li>Elementos expresivos</li>
+            </ul>
+          </div>
+        </details>
+
+        <details name="clase">
+          <summary>Violín <span>Música clásica y popular</span></summary>
+          <div class="class-body">
+            <div>
+              <p>Un espacio de expresión, diversión y crecimiento musical, con distintos métodos y un programa totalmente personalizado, para principiantes y avanzados.</p>
+              <a class="btn" data-wa="¡Hola! Quiero consultar por las clases de violín." href="https://wa.me/5491127972045">Consultar por violín</a>
+            </div>
+            <ul>
+              <li>Oído musical y sensibilidad</li>
+              <li>Leer y escribir música</li>
+              <li>Creatividad y criterio musical</li>
+              <li>Compartir con otros estudiantes</li>
+            </ul>
+          </div>
+        </details>
+
+        <details name="clase">
+          <summary>Flauta dulce y melódica <span>Refuerzo de lo que se ve en la escuela</span></summary>
+          <div class="class-body">
+            <div>
+              <p>Una clase pensada para reforzar lo que se trabaja en la escuela de una forma más didáctica y divertida.</p>
+              <a class="btn" data-wa="¡Hola! Quiero consultar por las clases de flauta y melódica." href="https://wa.me/5491127972045">Consultar por flauta</a>
+            </div>
+            <ul>
+              <li>Lectura musical</li>
+              <li>Posiciones de las notas</li>
+            </ul>
+          </div>
+        </details>
+
+        <details name="clase">
+          <summary>Cajón peruano y bombo <span>Percusión para principiantes y avanzados</span></summary>
+          <div class="class-body">
+            <div>
+              <p>Exploramos las técnicas y los sonidos de cada instrumento con ejercicios prácticos y ritmos de distintos géneros. No importa tu experiencia previa.</p>
+              <a class="btn" data-wa="¡Hola! Quiero consultar por las clases de percusión." href="https://wa.me/5491127972045">Consultar por percusión</a>
+            </div>
+            <ul>
+              <li>Patrones y células rítmicas</li>
+              <li>Reconocimiento de compases</li>
+              <li>Coordinación y disociación</li>
+              <li>Dinámicas y acentuaciones</li>
+            </ul>
+          </div>
+        </details>
+
+        <details name="clase">
+          <summary>Lenguaje musical <span>Leer, escribir y crear música</span></summary>
+          <div class="class-body">
+            <div>
+              <p>Aprendés los signos con los que se escribe la música y las herramientas para leer una partitura, interpretarla y crear la tuya.</p>
+              <a class="btn" data-wa="¡Hola! Quiero consultar por las clases de lenguaje musical." href="https://wa.me/5491127972045">Consultar por lenguaje musical</a>
+            </div>
+            <ul>
+              <li>Ritmo: figuras, silencios, tresillos y puntillos</li>
+              <li>Melodía y armonía: pentagrama, claves y alteraciones</li>
+              <li>Matices: signos de expresión</li>
+            </ul>
+          </div>
+        </details>
+
+        <details name="clase">
+          <summary>Apreciación musical <span>Aprender a escuchar</span></summary>
+          <div class="class-body">
+            <div>
+              <p>Para entender la música desde el lugar del oyente: su teoría, su historia, cómo usa el compositor cada elemento y cómo lo recibe quien escucha.</p>
+              <a class="btn" data-wa="¡Hola! Quiero consultar por las clases de apreciación musical." href="https://wa.me/5491127972045">Consultar por apreciación</a>
+            </div>
+            <ul>
+              <li>Teoría e historia</li>
+              <li>Recursos del compositor</li>
+              <li>Escucha activa</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- INSCRIPCIÓN -->
+    <section class="signup" id="inscripcion">
+      <div class="wrap two">
+        <div>
+          <h2>Inscripción 2026</h2>
+          <p class="lead">Elegí tu actividad, completá la ficha de Google y avisanos por WhatsApp para coordinar.</p>
+          <h3>Antes de anotarte</h3>
+          <ul class="rules">
+            <li>La cuota se paga del 1 al 10 de cada mes.</li>
+            <li>Las clases grupales no se recuperan.</li>
+            <li>Si te enfermás o te surge algo, avisale a tu profe para coordinar la recuperación.</li>
+            <li>Para menores, la ficha pide los datos de un adulto responsable.</li>
+          </ul>
+        </div>
+        <form class="form" id="signup-form">
+          <label for="nombre">Nombre y apellido</label>
+          <input id="nombre" type="text" autocomplete="name">
+          <fieldset>
+            <legend>Actividad</legend>
+            <div class="checks">
+              <label><input type="checkbox" name="actividad" value="Canto individual"> Canto individual</label>
+              <label><input type="checkbox" name="actividad" value="Canto Grupal"> Canto grupal</label>
+              <label><input type="checkbox" name="actividad" value="Gym vocal"> Gym vocal</label>
+              <label><input type="checkbox" name="actividad" value="Instrumento - GUITARRA"> Guitarra</label>
+              <label><input type="checkbox" name="actividad" value="Instrumento - TECLADO"> Teclado</label>
+              <label><input type="checkbox" name="actividad" value="Instrumento - VIOLIN"> Violín</label>
+              <label><input type="checkbox" name="actividad" value="Instrumento - ENSAMBLE"> Ensamble</label>
+              <label><input type="checkbox" name="actividad" value="Dance kids"> Dance kids</label>
+              <label><input type="checkbox" name="actividad" value="Dance fitness"> Dance fitness</label>
+              <label><input type="checkbox" name="actividad" value="Comedia Musical"> Comedia musical</label>
+            </div>
+          </fieldset>
+          <label for="nivel">Nivel</label>
+          <select id="nivel">
+            <option>Principiante</option>
+            <option>Ex alumno</option>
+            <option>Con conocimiento</option>
+          </select>
+          <a class="btn" id="signup-google" href="https://docs.google.com/forms/d/e/1FAIpQLScPnEPMc5FQZ_50dqcuMyDVvfS4Be8-xokWdHtRR3R3swr8kA/viewform" target="_blank" rel="noopener">1. Completar la ficha</a>
+          <a class="btn btn-line" id="signup-wa" href="https://wa.me/5491127972045" target="_blank" rel="noopener">2. Avisar por WhatsApp</a>
+          <p class="note">La ficha se abre en otra pestaña y pide iniciar sesión con una cuenta de Google. Cuando la envíes, volvé acá para avisarnos.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="gallery" id="espacio">
+      <div class="wrap">
+        <h2>Así se vive el espacio</h2>
+        <div class="photos">
+          <img class="wide" src="img/salon-canto.jpg" alt="Clase de canto en el salón, con luces de colores" loading="lazy">
+          <img src="img/5bc6cf76-7ccd-4990-93af-6ec0319356a3.jpg" alt="Alumna cantando frente a un micrófono de pie" loading="lazy">
+          <img src="img/bcfd528f-c440-49c9-90d5-22dba3a151a8.jpg" alt="Tres guitarras de distintos tamaños en su soporte" loading="lazy">
+          <img src="img/IMG_2201.jpg" alt="Alumno practicando teclado con su cuaderno de música" loading="lazy">
+          <img src="img/IMG_2199.jpg" alt="Alumna tocando el violín frente al atril" loading="lazy">
+          <img class="wide" src="img/cb29da85-70bc-4c89-a963-fcf4e94a53bf.jpg" alt="Grupo de alumnos sentados en el salón" loading="lazy">
+          <img class="wide" src="img/salon-teclado.jpg" alt="Alumna cantando acompañada por teclado en el salón" loading="lazy">
+          <img src="img/IMG_3409.jpg" alt="Alumna aprendiendo guitarra junto a su docente" loading="lazy">
+          <img src="img/4c6c148b-04f1-4ca6-92d0-5575d8b45ca0.jpg" alt="Alumno cantando con micrófono frente al logo del espacio" loading="lazy">
+          <img src="img/7a0e1a87-e04c-4792-a2b9-d6e8b3dfe221.jpg" alt="Alumna cantando con luces azules de fondo" loading="lazy">
+          <img src="img/975b0489-4559-4261-b912-81d1cdca062b.jpg" alt="Bajo eléctrico, bombos y un corazón con notas musicales en la pared" loading="lazy">
+          <img class="wide" src="img/3f0086e9-e4fc-429b-85fd-d455b48c36a8.jpg" alt="Teclado y micrófono listos para una clase" loading="lazy">
+          <!-- Para sumar otra foto, copiá una línea <img> de arriba y cambiá el nombre del archivo y el texto alt -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOWS -->
+    <section class="shows" id="shows">
+      <div class="wrap shows-in">
+        <img src="img/7d1860e4-3c2b-4bcb-810e-454d495a3e05.jpg" alt="Una cantante con micrófono bajo luces azules y violetas" loading="lazy">
+        <div class="shows-text">
+          <h2>Llevá la música en vivo a tu evento</h2>
+          <p>Contanos qué estás organizando y te respondemos por WhatsApp.</p>
+          <ul>
+            <li>Shows en vivo</li>
+            <li>Karaoke</li>
+            <li>Música para eventos</li>
+          </ul>
+        </div>
+        <form class="form" id="show-form">
+          <label for="tipo">¿Qué querés contratar?</label>
+          <select id="tipo">
+            <option>Show en vivo</option>
+            <option>Karaoke</option>
+            <option>Música para un evento</option>
+            <option>Otra propuesta</option>
+          </select>
+          <label for="fecha">Fecha del evento</label>
+          <input id="fecha" type="date">
+          <label for="lugar">Localidad</label>
+          <input id="lugar" type="text" autocomplete="address-level2">
+          <label for="detalle">Contanos más</label>
+          <textarea id="detalle" rows="3"></textarea>
+          <a class="btn" id="show-send" href="https://wa.me/5491127972045" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+        </form>
+      </div>
+    </section>
+
+    <!-- PREGUNTAS -->
+    <section class="faq" id="preguntas">
+      <div class="wrap two">
+        <div class="faq-side">
+          <h2>Antes de empezar</h2>
+          <img src="img/8f3f262d-696d-4af4-94ce-7d79939d9880.jpg" alt="Micrófono de estudio con filtro antipop" loading="lazy">
+          <a class="btn" data-wa="¡Hola! Tengo una consulta antes de empezar." href="https://wa.me/5491127972045">Hacé tu consulta</a>
+        </div>
+        <dl>
+          <dt>¿Necesito talento o saber algo de antes?</dt>
+          <dd>No. Se aprende practicando. Podés arrancar desde cero, y si ya tocás o cantás, partimos de lo que sabés.</dd>
+          <dt>¿Hay un límite de edad?</dt>
+          <dd>No. En la infancia se aprende como un juego, pero damos clases para todas las edades.</dd>
+          <dt>¿Cuánto tiempo lleva aprender?</dt>
+          <dd>Depende de cada persona. No hay métodos mágicos: cuanto más practiques en la semana, más rápido vas a notar los progresos.</dd>
+          <dt>¿Qué estilo es más fácil para empezar?</dt>
+          <dd>El que más te guste. El tango, el rock, las baladas, el country y la cumbia comparten muchas de las mismas armonías, así que elegís vos y el profesor ajusta la dificultad.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact" id="contacto">
+      <div class="contact-in">
+        <h2>¡Animate! Empezá a estudiar lo que te gusta</h2>
+        <p>Escribinos, contanos qué te gustaría tocar o cantar y coordinamos.</p>
+        <div class="contact-links">
+          <a data-wa="¡Hola! Quiero hacer una consulta." href="https://wa.me/5491127972045">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            <span><small>WhatsApp</small>11 2797-2045</span>
+            <b>Escribir</b>
+          </a>
+          <a href="https://www.instagram.com/espaciojulietaguevara" target="_blank" rel="noopener">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            <span><small>Instagram</small>@espaciojulietaguevara</span>
+            <b>Ver perfil</b>
+          </a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Esteban+Echeverr%C3%ADa+342%2C+B1806+Trist%C3%A1n+Su%C3%A1rez%2C+Provincia+de+Buenos+Aires" target="_blank" rel="noopener">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <span><small>Dónde estamos</small>Esteban Echeverría 342, Tristán Suárez</span>
+            <b>Cómo llegar</b>
+          </a>
+          <a data-wa="¡Hola! Quiero consultar por días y horarios." href="https://wa.me/5491127972045">
+            <i class="fa-regular fa-clock" aria-hidden="true"></i>
+            <span><small>Horarios</small>Personalizados, los coordinamos con vos</span>
+            <b>Consultar</b>
+          </a>
+        </div>
+      </div>
+      <iframe class="map" title="Mapa: Esteban Echeverría 342, Tristán Suárez" src="https://www.google.com/maps?q=Esteban+Echeverr%C3%ADa+342,+B1806+Trist%C3%A1n+Su%C3%A1rez,+Provincia+de+Buenos+Aires&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <a class="footer-logo" href="#inicio"><img src="img/logo.jpeg" alt="Espacio Julieta Guevara, volver al inicio" loading="lazy"></a>
+      <div class="footer-text">
+        <p>Crear y recrear la música</p>
+        <address>Esteban Echeverría 342<br>Tristán Suárez, Buenos Aires</address>
+      </div>
+      <nav class="footer-nav" aria-label="Pie de página">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#clases">Clases</a>
+        <a href="#inscripcion">Inscripción</a>
+        <a href="#espacio">Espacio</a>
+        <a href="#shows">Shows</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <div class="footer-social">
+        <a data-wa="¡Hola! Quiero hacer una consulta." href="https://wa.me/5491127972045" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+        <a href="https://www.instagram.com/espaciojulietaguevara" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div class="wrap footer-end">© 2026 Espacio Julieta Guevara</div>
+  </footer>
+
+  <!-- BOTÓN FIJO DE WHATSAPP -->
+  <a class="wa-float" data-wa="¡Hola! Quiero hacer una consulta." href="https://wa.me/5491127972045">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    WhatsApp
+  </a>
+
+  <!-- VISOR DE FOTOS -->
+  <dialog class="viewer" id="viewer" aria-label="Foto ampliada">
+    <img id="viewer-img" src="data:," alt="">
+    <div class="viewer-bar">
+      <button class="btn" id="viewer-prev" type="button">Anterior</button>
+      <span id="viewer-count"></span>
+      <button class="btn" id="viewer-next" type="button">Siguiente</button>
+      <button class="btn" id="viewer-close" type="button">Cerrar</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
