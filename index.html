@@ -7,9 +7,9 @@
   <meta name="description" content="Escuela de música en Tristán Suárez. Clases individuales de canto, piano, guitarra, bajo, ukelele, violín, flauta y percusión para todas las edades. Shows en vivo y karaoke.">
 
   <!-- Vista previa al compartir el link. Si cambia la dirección de la web, actualizá estas tres direcciones -->
-  <link rel="canonical" href="https://hcecilia240-oss.github.io/espaciojulietaguevara/">
-  <meta property="og:url" content="https://hcecilia240-oss.github.io/espaciojulietaguevara/">
-  <meta property="og:image" content="https://hcecilia240-oss.github.io/espaciojulietaguevara/img/compartir.jpg">
+  <link rel="canonical" href="https://espaciojulietaguevara.com.ar/">
+  <meta property="og:url" content="https://espaciojulietaguevara.com.ar/">
+  <meta property="og:image" content="https://espaciojulietaguevara.com.ar/img/compartir.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:type" content="website">
@@ -48,6 +48,18 @@
   </header>
 
   <main>
+    <!-- PROMO DE ENERO: se oculta sola el 1 de febrero de 2027 -->
+    <section class="promo" id="promo" aria-label="Promo de enero">
+      <div class="wrap promo-in">
+        <p class="promo-title">2 x 1 en enero</p>
+        <p>Empezá el año con música. Escribinos y te contamos cómo aprovechar la promo.</p>
+        <a class="btn" data-wa="¡Hola! Quiero consultar por la promo 2 x 1 de enero." href="https://wa.me/5491127972045">Quiero el 2 x 1</a>
+      </div>
+    </section>
+    <script>
+      if (new Date() >= new Date(2027, 1, 1)) document.getElementById("promo").remove();
+    </script>
+
     <!-- INICIO -->
     <section class="hero" id="inicio">
       <div class="wrap hero-in">
@@ -95,7 +107,7 @@
     <!-- NOSOTROS -->
     <section class="about" id="nosotros">
       <div class="wrap about-in">
-        <img src="img/juli.jpg" alt="Una cantante sonríe con un micrófono de estudio en la mano" loading="lazy">
+        <img src="img/nosotros.jpg" alt="Julieta Guevara, con anteojos y saco negro, sonríe con un micrófono en la mano" loading="lazy">
         <div>
           <h2>Un espacio para crear y recrear la música</h2>
           <div class="text">
@@ -292,16 +304,21 @@
           <fieldset>
             <legend>Actividad</legend>
             <div class="checks">
+              <!-- El value tiene que ser idéntico a la opción de la ficha de Google -->
               <label><input type="checkbox" name="actividad" value="Canto individual"> Canto individual</label>
               <label><input type="checkbox" name="actividad" value="Canto Grupal"> Canto grupal</label>
-              <label><input type="checkbox" name="actividad" value="Gym vocal"> Gym vocal</label>
+              <label><input type="checkbox" name="actividad" value="Instrumento - BOMBO"> Bombo</label>
               <label><input type="checkbox" name="actividad" value="Instrumento - GUITARRA"> Guitarra</label>
               <label><input type="checkbox" name="actividad" value="Instrumento - TECLADO"> Teclado</label>
               <label><input type="checkbox" name="actividad" value="Instrumento - VIOLIN"> Violín</label>
               <label><input type="checkbox" name="actividad" value="Instrumento - ENSAMBLE"> Ensamble</label>
-              <label><input type="checkbox" name="actividad" value="Dance kids"> Dance kids</label>
-              <label><input type="checkbox" name="actividad" value="Dance fitness"> Dance fitness</label>
-              <label><input type="checkbox" name="actividad" value="Comedia Musical"> Comedia musical</label>
+              <label><input type="checkbox" name="actividad" value="Instrumento - UKELELE"> Ukelele</label>
+              <label><input type="checkbox" name="actividad" value="Instrumento - BAJO"> Bajo</label>
+              <label><input type="checkbox" name="actividad" value="Canto grupal KIDS"> Canto grupal kids</label>
+              <label><input type="checkbox" name="actividad" value="Instrumento - MELÓDICA"> Melódica</label>
+              <label><input type="checkbox" name="actividad" value="Instrumento- FLAUTA DULCE"> Flauta dulce</label>
+              <label><input type="checkbox" name="actividad" value="Clase Lenguaje Musical"> Lenguaje musical</label>
+              <label><input type="checkbox" name="actividad" value="Clase de Apreciación Musical"> Apreciación musical</label>
             </div>
           </fieldset>
           <label for="nivel">Nivel</label>
